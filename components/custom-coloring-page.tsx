@@ -304,16 +304,15 @@ img { max-width: 100%; max-height: 100vh; object-fit: contain; }
           onClick={onBack}
           className={cn(
             "flex items-center justify-center",
-            "w-10 h-10 rounded-full",
-            "bg-muted text-foreground",
-            "transition-all duration-200 active:scale-90",
+            "w-11 h-11 rounded-full press-pop",
+            "bg-card text-foreground border-4 border-foreground shadow-pop",
             "min-h-[44px] min-w-[44px]"
           )}
           aria-label="Go back"
         >
           <ArrowLeft className="w-5 h-5" />
         </button>
-        <h1 className="text-base font-bold text-foreground text-center flex-1 px-2 truncate">
+        <h1 className="text-lg font-extrabold text-foreground text-center flex-1 px-2 truncate uppercase tracking-tight">
           {pageName}
         </h1>
         <div className="flex items-center gap-2">
@@ -321,9 +320,8 @@ img { max-width: 100%; max-height: 100vh; object-fit: contain; }
             onClick={handleSave}
             className={cn(
               "flex items-center justify-center",
-              "w-10 h-10 rounded-full",
-              "bg-muted text-foreground",
-              "transition-all duration-200 active:scale-90",
+              "w-11 h-11 rounded-full press-pop",
+              "bg-accent text-accent-foreground border-4 border-foreground shadow-pop",
               "min-h-[44px] min-w-[44px]"
             )}
             aria-label="Save"
@@ -334,9 +332,8 @@ img { max-width: 100%; max-height: 100vh; object-fit: contain; }
             onClick={handlePrint}
             className={cn(
               "flex items-center justify-center",
-              "w-10 h-10 rounded-full",
-              "bg-muted text-foreground",
-              "transition-all duration-200 active:scale-90",
+              "w-11 h-11 rounded-full press-pop",
+              "bg-secondary text-secondary-foreground border-4 border-foreground shadow-pop",
               "min-h-[44px] min-w-[44px]"
             )}
             aria-label="Print"
@@ -350,16 +347,16 @@ img { max-width: 100%; max-height: 100vh; object-fit: contain; }
       <main className="flex-1 relative px-4 flex items-center justify-center overflow-hidden">
         {/* Save success toast */}
         {showSaveSuccess && (
-          <div className="absolute top-2 left-1/2 -translate-x-1/2 z-20 px-5 py-2.5 bg-accent text-accent-foreground rounded-full font-bold shadow-lg text-sm animate-in fade-in slide-in-from-top-2">
-            Saved to device
+          <div className="absolute top-2 left-1/2 -translate-x-1/2 z-20 px-5 py-2.5 bg-accent text-accent-foreground border-4 border-foreground rounded-full font-extrabold shadow-pop text-sm animate-in fade-in slide-in-from-top-2">
+            Saved to device!
           </div>
         )}
 
         {/* Canvas container */}
-        <div className="w-full max-w-2xl bg-card rounded-2xl shadow-lg overflow-hidden border border-border">
+        <div className="w-full max-w-2xl bg-card rounded-3xl shadow-pop-lg overflow-hidden border-4 border-foreground">
           {!imageLoaded && (
             <div className="aspect-[3/4] flex items-center justify-center">
-              <div className="w-12 h-12 border-3 border-primary border-t-transparent rounded-full animate-spin" />
+              <div className="w-12 h-12 border-4 border-primary border-t-transparent rounded-full animate-spin" />
             </div>
           )}
           <canvas
@@ -384,8 +381,8 @@ img { max-width: 100%; max-height: 100vh; object-fit: contain; }
       {/* Bottom toolbar */}
       <footer className="p-4 pb-8 bg-background">
         <div className="max-w-2xl mx-auto flex flex-col gap-3">
-          {/* Tool bar - dark surface */}
-          <div className="flex items-center justify-between bg-tool-surface rounded-2xl p-2 shadow-lg">
+            {/* Tool bar - dark surface */}
+            <div className="flex items-center justify-between bg-tool-surface rounded-2xl p-2 border-4 border-foreground shadow-pop">
             {/* Tool selection */}
             <div className="flex items-center gap-1">
               <button
@@ -510,7 +507,7 @@ img { max-width: 100%; max-height: 100vh; object-fit: contain; }
           {/* Color picker row with active color preview */}
           <div className="flex items-center gap-3">
             <div
-              className="w-10 h-10 rounded-full border-3 border-foreground shadow-md flex-shrink-0"
+              className="w-11 h-11 rounded-full border-4 border-foreground shadow-pop flex-shrink-0"
               style={{ backgroundColor: activeTool === "eraser" ? "transparent" : selectedColor }}
               aria-label="Current color"
             >

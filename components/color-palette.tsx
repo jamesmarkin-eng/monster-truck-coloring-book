@@ -95,11 +95,11 @@ export function ColorPalette({ selectedColor, onColorSelect }: ColorPaletteProps
             onClick={() => onColorSelect(color.hex)}
             className={cn(
               "w-10 h-10 rounded-full flex-shrink-0 transition-all duration-150",
-              "border-2 active:scale-90",
+              "border-[3px] border-foreground active:scale-90",
               "min-h-[44px] min-w-[44px]",
               selectedColor === color.hex
-                ? "border-foreground scale-110 shadow-lg ring-2 ring-primary/30"
-                : "border-card shadow-sm"
+                ? "scale-110 shadow-pop ring-4 ring-accent"
+                : "shadow-sm"
             )}
             style={{ backgroundColor: color.hex }}
             aria-label={`Select ${color.name} color`}
@@ -110,7 +110,7 @@ export function ColorPalette({ selectedColor, onColorSelect }: ColorPaletteProps
           onClick={() => setExpanded(!expanded)}
           className={cn(
             "w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center",
-            "bg-muted text-muted-foreground border-2 border-border",
+            "bg-card text-foreground border-[3px] border-foreground shadow-sm",
             "min-h-[44px] min-w-[44px]",
             "transition-all active:scale-90"
           )}
@@ -122,7 +122,7 @@ export function ColorPalette({ selectedColor, onColorSelect }: ColorPaletteProps
 
       {/* Expanded palette */}
       {expanded && (
-        <div className="flex flex-col gap-3 bg-card rounded-2xl p-3 border border-border shadow-inner animate-in slide-in-from-bottom-2 duration-200">
+        <div className="flex flex-col gap-3 bg-card rounded-2xl p-3 border-4 border-foreground shadow-pop animate-in slide-in-from-bottom-2 duration-200">
           {colorGroups.map((group) => (
             <div key={group.name}>
               <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide mb-1.5 block">
@@ -135,11 +135,11 @@ export function ColorPalette({ selectedColor, onColorSelect }: ColorPaletteProps
                     onClick={() => onColorSelect(color.hex)}
                     className={cn(
                       "w-9 h-9 rounded-lg transition-all duration-150",
-                      "border active:scale-90",
+                      "border-[3px] border-foreground active:scale-90",
                       "min-h-[44px] min-w-[44px]",
                       selectedColor === color.hex
-                        ? "border-foreground scale-105 shadow-md ring-2 ring-primary/30"
-                        : "border-border/50 shadow-sm"
+                        ? "scale-105 shadow-pop ring-4 ring-accent"
+                        : "shadow-sm"
                     )}
                     style={{ backgroundColor: color.hex }}
                     aria-label={`Select ${color.name}`}

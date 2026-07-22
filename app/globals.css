@@ -4,85 +4,85 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Premium kids app - warm cream base with vibrant accents */
-  --background: oklch(0.965 0.008 85);
-  --foreground: oklch(0.22 0.03 280);
+  /* Bold high-energy kids app - sunny base, loud sticker colors, ink outlines */
+  --background: oklch(0.96 0.03 95);
+  --foreground: oklch(0.22 0.04 265);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.03 280);
+  --card-foreground: oklch(0.22 0.04 265);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.03 280);
-  /* Energetic orange-red - monster truck fire */
-  --primary: oklch(0.65 0.22 30);
+  --popover-foreground: oklch(0.22 0.04 265);
+  /* Fiery orange-red - monster truck fire */
+  --primary: oklch(0.62 0.24 29);
   --primary-foreground: oklch(1 0 0);
-  /* Warm sand */
-  --secondary: oklch(0.94 0.02 85);
-  --secondary-foreground: oklch(0.35 0.03 280);
+  /* Bold racing blue */
+  --secondary: oklch(0.58 0.18 245);
+  --secondary-foreground: oklch(1 0 0);
   /* Soft neutral */
-  --muted: oklch(0.95 0.01 85);
-  --muted-foreground: oklch(0.50 0.02 280);
-  /* Vibrant teal accent */
-  --accent: oklch(0.62 0.15 185);
-  --accent-foreground: oklch(1 0 0);
-  --destructive: oklch(0.58 0.22 25);
+  --muted: oklch(0.93 0.02 95);
+  --muted-foreground: oklch(0.45 0.03 265);
+  /* Electric lightning yellow */
+  --accent: oklch(0.85 0.18 92);
+  --accent-foreground: oklch(0.22 0.04 265);
+  --destructive: oklch(0.58 0.24 25);
   --destructive-foreground: oklch(1 0 0);
-  --border: oklch(0.90 0.01 85);
-  --input: oklch(0.96 0.005 85);
-  --ring: oklch(0.65 0.22 30);
+  --border: oklch(0.22 0.04 265);
+  --input: oklch(0.96 0.01 95);
+  --ring: oklch(0.62 0.24 29);
   /* Chart accents */
-  --chart-1: oklch(0.65 0.22 30);
-  --chart-2: oklch(0.72 0.18 55);
-  --chart-3: oklch(0.80 0.15 90);
+  --chart-1: oklch(0.62 0.24 29);
+  --chart-2: oklch(0.85 0.18 92);
+  --chart-3: oklch(0.58 0.18 245);
   --chart-4: oklch(0.62 0.15 185);
-  --chart-5: oklch(0.55 0.18 280);
-  --radius: 1rem;
+  --chart-5: oklch(0.55 0.18 30);
+  --radius: 1.25rem;
   /* Tool surface for coloring toolbar */
-  --tool-surface: oklch(0.18 0.02 280);
-  --tool-surface-foreground: oklch(0.95 0.005 85);
-  --sidebar: oklch(0.96 0.01 85);
-  --sidebar-foreground: oklch(0.22 0.03 280);
-  --sidebar-primary: oklch(0.65 0.22 30);
+  --tool-surface: oklch(0.20 0.04 265);
+  --tool-surface-foreground: oklch(0.97 0.01 95);
+  --sidebar: oklch(0.96 0.02 95);
+  --sidebar-foreground: oklch(0.22 0.04 265);
+  --sidebar-primary: oklch(0.62 0.24 29);
   --sidebar-primary-foreground: oklch(1 0 0);
-  --sidebar-accent: oklch(0.94 0.02 85);
-  --sidebar-accent-foreground: oklch(0.35 0.03 280);
-  --sidebar-border: oklch(0.90 0.01 85);
-  --sidebar-ring: oklch(0.65 0.22 30);
+  --sidebar-accent: oklch(0.85 0.18 92);
+  --sidebar-accent-foreground: oklch(0.22 0.04 265);
+  --sidebar-border: oklch(0.22 0.04 265);
+  --sidebar-ring: oklch(0.62 0.24 29);
 }
 
 .dark {
-  --background: oklch(0.965 0.008 85);
-  --foreground: oklch(0.22 0.03 280);
+  --background: oklch(0.96 0.03 95);
+  --foreground: oklch(0.22 0.04 265);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.03 280);
+  --card-foreground: oklch(0.22 0.04 265);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.03 280);
-  --primary: oklch(0.65 0.22 30);
+  --popover-foreground: oklch(0.22 0.04 265);
+  --primary: oklch(0.62 0.24 29);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.94 0.02 85);
-  --secondary-foreground: oklch(0.35 0.03 280);
-  --muted: oklch(0.95 0.01 85);
-  --muted-foreground: oklch(0.50 0.02 280);
-  --accent: oklch(0.62 0.15 185);
-  --accent-foreground: oklch(1 0 0);
-  --destructive: oklch(0.58 0.22 25);
+  --secondary: oklch(0.58 0.18 245);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(0.93 0.02 95);
+  --muted-foreground: oklch(0.45 0.03 265);
+  --accent: oklch(0.85 0.18 92);
+  --accent-foreground: oklch(0.22 0.04 265);
+  --destructive: oklch(0.58 0.24 25);
   --destructive-foreground: oklch(1 0 0);
-  --border: oklch(0.90 0.01 85);
-  --input: oklch(0.96 0.005 85);
-  --ring: oklch(0.65 0.22 30);
-  --chart-1: oklch(0.65 0.22 30);
-  --chart-2: oklch(0.72 0.18 55);
-  --chart-3: oklch(0.80 0.15 90);
+  --border: oklch(0.22 0.04 265);
+  --input: oklch(0.96 0.01 95);
+  --ring: oklch(0.62 0.24 29);
+  --chart-1: oklch(0.62 0.24 29);
+  --chart-2: oklch(0.85 0.18 92);
+  --chart-3: oklch(0.58 0.18 245);
   --chart-4: oklch(0.62 0.15 185);
-  --chart-5: oklch(0.55 0.18 280);
-  --tool-surface: oklch(0.18 0.02 280);
-  --tool-surface-foreground: oklch(0.95 0.005 85);
-  --sidebar: oklch(0.96 0.01 85);
-  --sidebar-foreground: oklch(0.22 0.03 280);
-  --sidebar-primary: oklch(0.65 0.22 30);
+  --chart-5: oklch(0.55 0.18 30);
+  --tool-surface: oklch(0.20 0.04 265);
+  --tool-surface-foreground: oklch(0.97 0.01 95);
+  --sidebar: oklch(0.96 0.02 95);
+  --sidebar-foreground: oklch(0.22 0.04 265);
+  --sidebar-primary: oklch(0.62 0.24 29);
   --sidebar-primary-foreground: oklch(1 0 0);
-  --sidebar-accent: oklch(0.94 0.02 85);
-  --sidebar-accent-foreground: oklch(0.35 0.03 280);
-  --sidebar-border: oklch(0.90 0.01 85);
-  --sidebar-ring: oklch(0.65 0.22 30);
+  --sidebar-accent: oklch(0.85 0.18 92);
+  --sidebar-accent-foreground: oklch(0.22 0.04 265);
+  --sidebar-border: oklch(0.22 0.04 265);
+  --sidebar-ring: oklch(0.62 0.24 29);
 }
 
 @theme inline {
@@ -144,6 +144,39 @@
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+/* Sticker/toy "pop" hard offset shadows for a bold, tactile feel */
+.shadow-pop {
+  box-shadow: 4px 4px 0 0 var(--foreground);
+}
+.shadow-pop-lg {
+  box-shadow: 6px 6px 0 0 var(--foreground);
+}
+.shadow-pop-primary {
+  box-shadow: 5px 5px 0 0 var(--primary);
+}
+/* Pressed state: element sinks into its shadow */
+.press-pop {
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.press-pop:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 0 var(--foreground) !important;
+}
+
+/* Playful looping bounce for hero accents */
+@keyframes truck-bounce {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(2deg);
+  }
+}
+.animate-truck-bounce {
+  animation: truck-bounce 2.4s ease-in-out infinite;
 }
 
 /* Safe area support for notched devices */
